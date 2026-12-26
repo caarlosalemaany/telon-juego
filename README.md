@@ -12,6 +12,8 @@ Desde entonces, abre siempre `Telon.exe`: se actualiza solo.
 
 ## Para jugar
 - Pon la dirección y la clave que te dé el DM.
+- Elige tu personaje en la lista y pulsa «Entrar».
+- Si no te deja entrar, cierra el juego y ábrelo otra vez desde `Telon.exe`, por si hay versión nueva.
 - Usa auriculares: hablas con tu voz dentro del juego.
 
 ## Créditos
