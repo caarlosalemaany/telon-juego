@@ -26,4 +26,4 @@ Desde entonces, abre siempre `Telon.exe`: se actualiza solo.
   - Universal Animation Library, de [Quaternius](https://quaternius.com), CC0.
 - Cuerpos: MakeHuman y Face Units (Mika Suominen), CC0.
 - Casas, enseres, plantas y ropa: packs de [Quaternius](https://quaternius.com), CC0. Madera: packs PSX de Pizza Doggy.
-- Letras: Jersey 15 y Jacquard 12, de The Soft Type Project Authors, [SIL Open Font License 1.1](https://openfontlicense.org).
+- Letras: Jersey 15 y Jacquard 12, de The Soft Type Project Authors; Grenze Gotisch, Texturina y Caveat, de The Grenze Gotisch, The Texturina y The Caveat Project Authors, [SIL Open Font License 1.1](https://openfontlicense.org).
